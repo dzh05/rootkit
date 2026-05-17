@@ -43,7 +43,7 @@ id
 # 验证当前用户非root
 # 运行下面命令提权
 
-mkdir("/tmp/.rootkit") 
+mkdir /tmp/.rootkit 
 
 # 再次运行
 id
